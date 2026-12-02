@@ -2,8 +2,10 @@
 
 Phần mềm quay, chụp và livestream màn hình cho **Windows** và **macOS** — gọn nhẹ, đẹp mắt, làm cho người Việt.
 
-> 💚 **iCam miễn phí** — tải về là dùng đủ mọi tính năng, không cần mua bản quyền hay mã kích hoạt.
-> Thấy iCam có ích thì có thể mời tác giả ly cà phê (nút trong app) — hoàn toàn tự nguyện.
+> 💚 **iCam miễn phí 100% — không có gói trả phí, không có bản Pro, không phải nâng cấp gói nào cả.**
+> Tải về là dùng ngon lành đủ mọi tính năng: không giới hạn thời gian quay, không tự chèn logo iCam vào video,
+> không cần tài khoản, bản quyền hay mã kích hoạt.
+> Thấy iCam có ích thì có thể mời tác giả ly cà phê (nút trong app) — hoàn toàn tự nguyện, không ủng hộ vẫn dùng đầy đủ như nhau.
 
 ## ⬇️ Tải về — miễn phí
 
