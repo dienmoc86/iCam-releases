@@ -2,12 +2,15 @@
 
 Phần mềm quay, chụp và livestream màn hình cho **Windows** và **macOS** — gọn nhẹ, đẹp mắt, làm cho người Việt.
 
-## ⬇️ Tải về
+> 💚 **iCam miễn phí** — tải về là dùng đủ mọi tính năng, không cần mua bản quyền hay mã kích hoạt.
+> Thấy iCam có ích thì có thể mời tác giả ly cà phê (nút trong app) — hoàn toàn tự nguyện.
 
-| Máy của bạn | Tải bộ cài |
-|---|---|
-| 🪟 **Windows 10 / 11** (64-bit) | [**⬇️ Tải cho Windows**](https://github.com/dienmoc86/iCam-releases/releases/latest/download/iCam-Setup.exe) · iCam-Setup.exe |
-| 🍎 **macOS 14 Sonoma trở lên** | [**⬇️ Tải cho macOS**](https://github.com/dienmoc86/iCam-releases/releases/download/v3.6.1/iCam-macOS.dmg) · Apple Silicon & Intel · bản 3.6.1 |
+## ⬇️ Tải về — miễn phí
+
+| Máy của bạn | Loại chip | Tải bộ cài |
+|---|---|---|
+| 🪟 **Windows 10 / 11** (64-bit) | Chip Intel hoặc AMD | [**⬇️ Tải cho Windows**](https://github.com/dienmoc86/iCam-releases/releases/latest/download/iCam-Setup.exe) · iCam-Setup.exe |
+| 🍎 **macOS 14 Sonoma trở lên** | **Cả chip Apple (M1, M2, M3, M4…) lẫn chip Intel** — một file dùng chung, không cần biết máy chip gì | [**⬇️ Tải cho macOS**](https://github.com/dienmoc86/iCam-releases/releases/download/v3.7.1/iCam-macOS.dmg) · bản 3.7.1 |
 
 Mọi phiên bản và ghi chú thay đổi: mục [Releases](https://github.com/dienmoc86/iCam-releases/releases).
 
