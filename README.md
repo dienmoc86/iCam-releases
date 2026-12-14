@@ -12,7 +12,7 @@ Phần mềm quay, chụp và livestream màn hình cho **Windows** và **macOS*
 | Máy của bạn | Loại chip | Tải bộ cài |
 |---|---|---|
 | 🪟 **Windows 10 / 11** (64-bit) | Chip Intel hoặc AMD | [**⬇️ Tải cho Windows**](https://github.com/dienmoc86/iCam-releases/releases/latest/download/iCam-Setup.exe) · iCam-Setup.exe |
-| 🍎 **macOS 14 Sonoma trở lên** | **Cả chip Apple (M1, M2, M3, M4…) lẫn chip Intel** — một file dùng chung, không cần biết máy chip gì | [**⬇️ Tải cho macOS**](https://github.com/dienmoc86/iCam-releases/releases/download/v3.7.1/iCam-macOS.dmg) · bản 3.7.1 |
+| 🍎 **macOS 14 Sonoma trở lên** | **Cả chip Apple (M1, M2, M3, M4…) lẫn chip Intel** — một file dùng chung, không cần biết máy chip gì | [**⬇️ Tải cho macOS**](https://github.com/dienmoc86/iCam-releases/releases/download/v3.7.4/iCam-macOS.dmg) · bản 3.7.4 |
 
 Mọi phiên bản và ghi chú thay đổi: mục [Releases](https://github.com/dienmoc86/iCam-releases/releases).
 
